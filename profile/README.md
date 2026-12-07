@@ -8,17 +8,17 @@
 
 *[Deutsch](#deutsch)*
 
-> **Consolidating in (formerly `ellmos` / `*-bricks`).** As of 2026-12-06, `13upto200` holds **0**
-> transferred tool repositories yet (`Phase 4` migration underway); 50 standalone tool repositories
+> **Consolidating in (formerly `ellmos` / `*-bricks`).** As of 2026-12-07, `13upto200` holds **1**
+> transferred public tool repository ([`PublisherRescue`](https://github.com/13upto200/PublisherRescue)) (`Phase 4` migration underway); 51 standalone tool repositories
 > across four product lines are scheduled to consolidate into `13upto200` (nautical miles 13 to 200
 > — practical workshop utilities outside the `mile201` assistant core). Each tool runs independently;
 > repository links go live here as transfers complete.
 
 ---
 
-## Product lines (snapshot 2026-12-06)
+## Product lines (snapshot 2026-12-07)
 
-### Document, mail & reading tools (11 tools)
+### Document, mail & reading tools (12 tools)
 
 Local processing for PDFs, scanned archives, mail intake, academic reading, and structured human notes.
 
@@ -29,6 +29,7 @@ Local processing for PDFs, scanned archives, mail intake, academic reading, and 
 | `CleanMarkdown` | Distraction-free Markdown reader/editor with PDF export |
 | `LitZentrum` | Academic literature catalog, BibTeX management, and PDF workspace |
 | `PDFtoPDFocr` | Batch Tesseract OCR turning scans into searchable PDFs |
+| [`PublisherRescue`](https://github.com/13upto200/PublisherRescue) | Local-first Microsoft Publisher (`.pub`) rescue to editable `.docx`, PDF, and ODG |
 | `MediaBrain` | Local media library and playlist organizer backed by SQLite |
 | `MailProcessor` | System tray launcher coordinating the local mail-intake tools |
 | `UniversalDocsGrabber` | IMAP/Gmail attachment fetcher with OCR and PDF archiving |
@@ -113,7 +114,7 @@ Local IDEs, static analyzers, API probers, repository triage, and desktop automa
 
 Unter **13upto200** sammeln sich die eigenständigen Programme und Dienstprogramme desselben Entwicklers (ehemals unter `ellmos` / `*-bricks`) — der geschützte Werkstatthafen zwischen Seemeile 13 und 200, getrennt vom persönlichen Assistenzsystem unter [open201miles](https://github.com/open201miles).
 
-- **Stand 2026-12-06:** Aktuell **0** Fach-Repositories übertragen (`Phase 4` in Vorbereitung); 50 eigenständige Werkzeug-Repositories in vier Produktlinien (Dokumente & Lesen · Dateien, Suche & Workspace · Entwicklung & Laufzeit · Einzelwerkzeuge & Prototypen) sind für die schrittweise Bündelung in `13upto200` vorgesehen; Links werden nach Abschluss des jeweiligen Transfers freigeschaltet.
+- **Stand 2026-12-07:** Aktuell **1** Fach-Repository übertragen und öffentlich ([`PublisherRescue`](https://github.com/13upto200/PublisherRescue), `Phase 4` läuft); 51 eigenständige Werkzeug-Repositories in vier Produktlinien (Dokumente & Lesen · Dateien, Suche & Workspace · Entwicklung & Laufzeit · Einzelwerkzeuge & Prototypen) sind für die schrittweise Bündelung in `13upto200` vorgesehen; Links werden nach Abschluss des jeweiligen Transfers freigeschaltet.
 - **Gemeinsamer Kern:** lokale Datenspeicherung (SQLite / Dateisystem), klare Trennung vom Assistenzkern (`mile201`) sowie maschinenlesbare Kontextdateien (`llms.txt` / `SKILL.md`).
 
 ---
