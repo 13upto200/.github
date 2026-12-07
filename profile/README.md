@@ -8,12 +8,11 @@
 
 *[Deutsch](#deutsch)*
 
-> **Consolidating in (formerly `ellmos` / `*-bricks`).** As of **2026-12-07**, `13upto200` holds **42**
-> transferred public tool repositories live (43 public repositories including `.github`, Phase 4a/4b/4c
+> **Consolidating in (formerly `ellmos` / `*-bricks`).** As of **2026-12-07**, `13upto200` holds **43**
+> transferred public tool repositories live (44 public repositories including `.github`, Phase 4
 > transfers complete). Of 51 planned standalone tools across our product lines (nautical miles 13 to 200
-> — practical workshop utilities outside the `mile201` assistant core), 42 are live below; `CareCenter-for-Codex`
-> remains temporarily in `dev-bricks` for GitHub Pages protection, and the remaining prototypes are pending
-> transfer. Each tool runs independently.
+> — practical workshop utilities outside the `mile201` assistant core), 43 are live below, and the
+> remaining 8 standalone utilities & prototypes are pending transfer. Each tool runs independently.
 
 ---
 
@@ -61,7 +60,7 @@ Desktop tools for exploring files, repairing cloud-sync locks, indexing knowledg
 | [`LaunchBoards`](https://github.com/13upto200/LaunchBoards) | Tabbed workspace launcher sharing the `SoftwareCenter` core |
 | [`WinStorePackager`](https://github.com/13upto200/WinStorePackager) | GUI and CLI helper for `AppxManifest` and MSIX packaging |
 
-### Development, automation & runtime utilities (13 public live, 1 pending)
+### Development, automation & runtime utilities (14 public live)
 
 Local IDEs, static analyzers, API probers, repository triage, and desktop automation helpers.
 
@@ -77,7 +76,7 @@ Local IDEs, static analyzers, API probers, repository triage, and desktop automa
 | [`app-rotator`](https://github.com/13upto200/app-rotator) | Windows tray utility for time-slicing resource-heavy desktop apps |
 | [`automation-master`](https://github.com/13upto200/automation-master) | Local automation health and scheduling overview |
 | [`automizer-for-claude-desktop`](https://github.com/13upto200/automizer-for-claude-desktop) | Scheduler utility for desktop-hosted tasks |
-| `CareCenter-for-Codex` *(pending transfer)* | Local maintenance tray and diagnostics CLI for Codex Desktop *(temporarily retained in `dev-bricks` for GitHub Pages protection)* |
+| [`CareCenter-for-Codex`](https://github.com/13upto200/CareCenter-for-Codex) | Local maintenance tray and diagnostics CLI for Codex Desktop ([GitHub Pages](https://13upto200.github.io/CareCenter-for-Codex/)) |
 | [`safe-start-for-codex`](https://github.com/13upto200/safe-start-for-codex) | Staged startup gate preventing automation launch storms |
 | [`companion-for-agy`](https://github.com/13upto200/companion-for-agy) | PTY wrapper capturing Gemini CLI responses cleanly |
 | [`zombie-killer-tray`](https://github.com/13upto200/zombie-killer-tray) | Conservative tray cleanup for orphaned MCP and language servers |
@@ -120,7 +119,7 @@ Local IDEs, static analyzers, API probers, repository triage, and desktop automa
 
 Unter **13upto200** sammeln sich die eigenständigen Programme und Dienstprogramme desselben Entwicklers (ehemals unter `ellmos` / `*-bricks`) — der geschützte Werkstatthafen zwischen Seemeile 13 und 200, getrennt vom persönlichen Assistenzsystem unter [open201miles](https://github.com/open201miles).
 
-- **Stand 2026-12-07:** Aktuell **42** übertragene öffentliche Werkzeug-Repositories live in `13upto200` (43 öffentliche Repositories inkl. `.github`; Phase-4a/4b/4c-Umzüge abgeschlossen). Von den 51 geplanten Einzelwerkzeugen (Dokumente, Mail & Lesen · Dateien, Suche & Workspace · Entwicklung, Automation & Laufzeit · Finanzen & Einzelwerkzeuge) sind die 42 Live-Repos oben direkt verlinkt; `CareCenter-for-Codex` verbleibt wegen GitHub-Pages-Schutz vorübergehend in `dev-bricks`, und die 8 Einzelwerkzeuge & Prototypen folgen schrittweise.
+- **Stand 2026-12-07:** Aktuell **43** übertragene öffentliche Werkzeug-Repositories live in `13upto200` (44 öffentliche Repositories inkl. `.github`; Phase-4-Umzüge abgeschlossen). Von den 51 geplanten Einzelwerkzeugen (Dokumente, Mail & Lesen · Dateien, Suche & Workspace · Entwicklung, Automation & Laufzeit · Finanzen & Einzelwerkzeuge) sind die 43 Live-Repos oben direkt verlinkt, und die 8 Einzelwerkzeuge & Prototypen folgen schrittweise.
 - **Gemeinsamer Kern:** lokale Datenspeicherung (SQLite / Dateisystem), klare Trennung vom Assistenzkern (`mile201`) sowie maschinenlesbare Kontextdateien (`llms.txt` / `SKILL.md`).
 
 ---
