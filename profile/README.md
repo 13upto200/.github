@@ -8,81 +8,87 @@
 
 *[Deutsch](#deutsch)*
 
-> **Consolidating in (formerly `ellmos` / `*-bricks`).** As of 2026-12-07, `13upto200` holds **1**
-> transferred public tool repository ([`PublisherRescue`](https://github.com/13upto200/PublisherRescue)) (`Phase 4` migration underway); 51 standalone tool repositories
-> across four product lines are scheduled to consolidate into `13upto200` (nautical miles 13 to 200
-> — practical workshop utilities outside the `mile201` assistant core). Each tool runs independently;
-> repository links go live here as transfers complete.
+> **Consolidating in (formerly `ellmos` / `*-bricks`).** As of **2026-12-07**, `13upto200` holds **42**
+> transferred public tool repositories live (43 public repositories including `.github`, Phase 4a/4b/4c
+> transfers complete). Of 51 planned standalone tools across our product lines (nautical miles 13 to 200
+> — practical workshop utilities outside the `mile201` assistant core), 42 are live below; `CareCenter-for-Codex`
+> remains temporarily in `dev-bricks` for GitHub Pages protection, and the remaining prototypes are pending
+> transfer. Each tool runs independently.
 
 ---
 
 ## Product lines (snapshot 2026-12-07)
 
-### Document, mail & reading tools (12 tools)
+### Document, mail & reading tools (12 public live)
 
 Local processing for PDFs, scanned archives, mail intake, academic reading, and structured human notes.
 
 | Tool | Focus |
 |---|---|
-| `DokuZen` | Cross-platform document, PDF, OCR, redaction, and conversion suite |
-| `DokuReader` | Local-first document library, topic trees, reading state, and PDF bundling |
-| `CleanMarkdown` | Distraction-free Markdown reader/editor with PDF export |
-| `LitZentrum` | Academic literature catalog, BibTeX management, and PDF workspace |
-| `PDFtoPDFocr` | Batch Tesseract OCR turning scans into searchable PDFs |
+| [`DokuZen`](https://github.com/13upto200/DokuZen) | Cross-platform document, PDF, OCR, redaction, and conversion suite |
+| [`DokuReader`](https://github.com/13upto200/DokuReader) | Local-first document library, topic trees, reading state, and PDF bundling |
+| [`CleanMarkdown`](https://github.com/13upto200/CleanMarkdown) | Distraction-free Markdown reader/editor with PDF export |
+| [`LitZentrum`](https://github.com/13upto200/LitZentrum) | Academic literature catalog, BibTeX management, and PDF workspace |
+| [`PDFtoPDFocr`](https://github.com/13upto200/PDFtoPDFocr) | Batch Tesseract OCR turning scans into searchable PDFs |
 | [`PublisherRescue`](https://github.com/13upto200/PublisherRescue) | Local-first Microsoft Publisher (`.pub`) rescue to editable `.docx`, PDF, and ODG |
-| `MediaBrain` | Local media library and playlist organizer backed by SQLite |
-| `MailProcessor` | System tray launcher coordinating the local mail-intake tools |
-| `UniversalDocsGrabber` | IMAP/Gmail attachment fetcher with OCR and PDF archiving |
-| `UniversalInvoiceMail` | Invoice/receipt collector with OCR and accounting-ready exports |
-| `UniversalMailCleaner` | Safe IMAP/Gmail mailbox cleanup with trash mode and rules |
-| `llm-note` | Local-first SQLite notebook written by AI assistants on your behalf |
+| [`MediaBrain`](https://github.com/13upto200/MediaBrain) | Local media library and playlist organizer backed by SQLite |
+| [`MailProcessor`](https://github.com/13upto200/MailProcessor) | System tray launcher coordinating the local mail-intake tools |
+| [`UniversalDocsGrabber`](https://github.com/13upto200/UniversalDocsGrabber) | IMAP/Gmail attachment fetcher with OCR and PDF archiving |
+| [`UniversalInvoiceMail`](https://github.com/13upto200/UniversalInvoiceMail) | Invoice/receipt collector with OCR and accounting-ready exports |
+| [`UniversalMailCleaner`](https://github.com/13upto200/UniversalMailCleaner) | Safe IMAP/Gmail mailbox cleanup with trash mode and rules |
+| [`llm-note`](https://github.com/13upto200/llm-note) | Local-first SQLite notebook written by AI assistants on your behalf |
 
-### Files, search, prompts & workspace utilities (16 tools)
+### Files, search, prompts & workspace utilities (16 public live)
 
 Desktop tools for exploring files, repairing cloud-sync locks, indexing knowledge, managing prompts, and packaging Windows apps.
 
 | Tool | Focus |
 |---|---|
-| `ExplorerPro` | Tabbed local-first file explorer with privacy checks and previews |
-| `ProFiler` | Document search, deduplication, and content indexing utility |
-| `ProSync` | Scheduled local folder synchronization and backup tool |
-| `CloudLockFixer` | Diagnostics and repair helper for stuck cloud-sync placeholders |
-| `SQLiteViewer` | Lightweight SQLite database browser, query view, and exporter |
-| `NoteSpaceLLM` | Local RAG workspace and document notebook |
-| `KnowledgeDigest` | Portable FTS5 search index and digest builder |
-| `ProfiPrompt` | Desktop prompt manager and template organizer |
-| `promptboard` | Tray utility for quick access to reusable prompt blocks |
-| `absorber` | Clipboard-to-file collector in the system tray |
-| `AmpelClip` | Clipboard privacy guard before pasting across contexts |
-| `RSS-BOOK` | Browser bookmark & RSS feed reader integration |
-| `RSS-BOOKSTORE` | Native companion host and folder sync for `RSS-BOOK` |
-| `SoftwareCenter` | Desktop launcher for local tools and workspaces |
-| `LaunchBoards` | Tabbed workspace launcher sharing the `SoftwareCenter` core |
-| `WinStorePackager` | GUI and CLI helper for `AppxManifest` and MSIX packaging |
+| [`ExplorerPro`](https://github.com/13upto200/ExplorerPro) | Tabbed local-first file explorer with privacy checks and previews |
+| [`ProFiler`](https://github.com/13upto200/ProFiler) | Document search, deduplication, and content indexing utility |
+| [`ProSync`](https://github.com/13upto200/ProSync) | Scheduled local folder synchronization and backup tool |
+| [`CloudLockFixer`](https://github.com/13upto200/CloudLockFixer) | Diagnostics and repair helper for stuck cloud-sync placeholders |
+| [`SQLiteViewer`](https://github.com/13upto200/SQLiteViewer) | Lightweight SQLite database browser, query view, and exporter |
+| [`NoteSpaceLLM`](https://github.com/13upto200/NoteSpaceLLM) | Local RAG workspace and document notebook |
+| [`KnowledgeDigest`](https://github.com/13upto200/KnowledgeDigest) | Portable FTS5 search index and digest builder |
+| [`ProfiPrompt`](https://github.com/13upto200/ProfiPrompt) | Desktop prompt manager and template organizer |
+| [`promptboard`](https://github.com/13upto200/promptboard) | Tray utility for quick access to reusable prompt blocks |
+| [`absorber`](https://github.com/13upto200/absorber) | Clipboard-to-file collector in the system tray |
+| [`AmpelClip`](https://github.com/13upto200/AmpelClip) | Clipboard privacy guard before pasting across contexts |
+| [`RSS-BOOK`](https://github.com/13upto200/RSS-BOOK) | Browser bookmark & RSS feed reader integration |
+| [`RSS-BOOKSTORE`](https://github.com/13upto200/RSS-BOOKSTORE) | Native companion host and folder sync for `RSS-BOOK` |
+| [`SoftwareCenter`](https://github.com/13upto200/SoftwareCenter) | Desktop launcher for local tools and workspaces |
+| [`LaunchBoards`](https://github.com/13upto200/LaunchBoards) | Tabbed workspace launcher sharing the `SoftwareCenter` core |
+| [`WinStorePackager`](https://github.com/13upto200/WinStorePackager) | GUI and CLI helper for `AppxManifest` and MSIX packaging |
 
-### Developer & runtime utilities (15 tools)
+### Development, automation & runtime utilities (13 public live, 1 pending)
 
 Local IDEs, static analyzers, API probers, repository triage, and desktop automation helpers.
 
 | Tool | Focus |
 |---|---|
-| `CodeBox` | PySide6 desktop code editor with LSP diagnostics and Git support |
-| `DevCenter` | Local project dashboard with static checks and build helpers |
-| `pythonbox` | Lightweight Windows Python IDE with integrated debugger |
-| `ApiProber` | Passive REST API endpoint inventory and OpenAPI helper |
-| `MethodenAnalyser` | Static Python AST analysis for imports, dead code, and duplicates |
-| `githubbot-core` | Standard-library GitHub triage, reporting, and review receipt core |
-| `WikiStub-Seed` | Multilingual structured JSON/Markdown knowledge stub generator |
-| `app-rotator` | Windows tray utility for time-slicing resource-heavy desktop apps |
-| `automation-master` | Local automation health and scheduling overview |
-| `automizer-for-claude-desktop` | Scheduler utility for desktop-hosted tasks |
-| `CareCenter-for-Codex` | Local maintenance tray and diagnostics CLI for Codex Desktop |
-| `safe-start-for-codex` | Staged startup gate preventing automation launch storms |
-| `companion-for-agy` | PTY wrapper capturing Gemini CLI responses cleanly |
-| `zombie-killer-tray` | Conservative tray cleanup for orphaned MCP and language servers |
-| `FinancialProof` | Exploratory local financial data workspace with strict no-advice boundary |
+| [`CodeBox`](https://github.com/13upto200/CodeBox) | PySide6 desktop code editor with LSP diagnostics and Git support |
+| [`DevCenter`](https://github.com/13upto200/DevCenter) | Local project dashboard with static checks and build helpers |
+| [`pythonbox`](https://github.com/13upto200/pythonbox) | Lightweight Windows Python IDE with integrated debugger |
+| [`ApiProber`](https://github.com/13upto200/ApiProber) | Passive REST API endpoint inventory and OpenAPI helper |
+| [`MethodenAnalyser`](https://github.com/13upto200/MethodenAnalyser) | Static Python AST analysis for imports, dead code, and duplicates |
+| [`githubbot-core`](https://github.com/13upto200/githubbot-core) | Standard-library GitHub triage, reporting, and review receipt core |
+| [`WikiStub-Seed`](https://github.com/13upto200/WikiStub-Seed) | Multilingual structured JSON/Markdown knowledge stub generator |
+| [`app-rotator`](https://github.com/13upto200/app-rotator) | Windows tray utility for time-slicing resource-heavy desktop apps |
+| [`automation-master`](https://github.com/13upto200/automation-master) | Local automation health and scheduling overview |
+| [`automizer-for-claude-desktop`](https://github.com/13upto200/automizer-for-claude-desktop) | Scheduler utility for desktop-hosted tasks |
+| `CareCenter-for-Codex` *(pending transfer)* | Local maintenance tray and diagnostics CLI for Codex Desktop *(temporarily retained in `dev-bricks` for GitHub Pages protection)* |
+| [`safe-start-for-codex`](https://github.com/13upto200/safe-start-for-codex) | Staged startup gate preventing automation launch storms |
+| [`companion-for-agy`](https://github.com/13upto200/companion-for-agy) | PTY wrapper capturing Gemini CLI responses cleanly |
+| [`zombie-killer-tray`](https://github.com/13upto200/zombie-killer-tray) | Conservative tray cleanup for orphaned MCP and language servers |
 
-### Focused standalone utilities & prototypes (8 tools)
+### Finance & utilities (1 public live)
+
+| Tool | Focus |
+|---|---|
+| [`FinancialProof`](https://github.com/13upto200/FinancialProof) | Exploratory local financial data workspace with strict no-advice boundary |
+
+### Focused standalone utilities & prototypes (8 pending transfer)
 
 | Tool | Focus |
 |---|---|
@@ -114,7 +120,7 @@ Local IDEs, static analyzers, API probers, repository triage, and desktop automa
 
 Unter **13upto200** sammeln sich die eigenständigen Programme und Dienstprogramme desselben Entwicklers (ehemals unter `ellmos` / `*-bricks`) — der geschützte Werkstatthafen zwischen Seemeile 13 und 200, getrennt vom persönlichen Assistenzsystem unter [open201miles](https://github.com/open201miles).
 
-- **Stand 2026-12-07:** Aktuell **1** Fach-Repository übertragen und öffentlich ([`PublisherRescue`](https://github.com/13upto200/PublisherRescue), `Phase 4` läuft); 51 eigenständige Werkzeug-Repositories in vier Produktlinien (Dokumente & Lesen · Dateien, Suche & Workspace · Entwicklung & Laufzeit · Einzelwerkzeuge & Prototypen) sind für die schrittweise Bündelung in `13upto200` vorgesehen; Links werden nach Abschluss des jeweiligen Transfers freigeschaltet.
+- **Stand 2026-12-07:** Aktuell **42** übertragene öffentliche Werkzeug-Repositories live in `13upto200` (43 öffentliche Repositories inkl. `.github`; Phase-4a/4b/4c-Umzüge abgeschlossen). Von den 51 geplanten Einzelwerkzeugen (Dokumente, Mail & Lesen · Dateien, Suche & Workspace · Entwicklung, Automation & Laufzeit · Finanzen & Einzelwerkzeuge) sind die 42 Live-Repos oben direkt verlinkt; `CareCenter-for-Codex` verbleibt wegen GitHub-Pages-Schutz vorübergehend in `dev-bricks`, und die 8 Einzelwerkzeuge & Prototypen folgen schrittweise.
 - **Gemeinsamer Kern:** lokale Datenspeicherung (SQLite / Dateisystem), klare Trennung vom Assistenzkern (`mile201`) sowie maschinenlesbare Kontextdateien (`llms.txt` / `SKILL.md`).
 
 ---
