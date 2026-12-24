@@ -8,17 +8,16 @@
 
 *[Deutsch](#deutsch)*
 
-> **Consolidating in (formerly `ellmos` / `*-bricks`).** As of **2026-12-07**, `13upto200` holds **43**
-> transferred public tool repositories live (44 public repositories including `.github`, Phase 4
-> transfers complete). Of 51 planned standalone tools across our product lines (nautical miles 13 to 200
-> — practical workshop utilities outside the `mile201` assistant core), 43 are live below, and the
-> remaining 8 standalone utilities & prototypes are pending transfer. Each tool runs independently.
+> **Consolidating in (formerly `ellmos` / `*-bricks`).** As of **2026-12-24**, `13upto200` holds **48**
+> public tool repositories (49 including `.github`), all listed below: practical utilities
+> between nautical miles 13 and 200, outside the `mile201` assistant core. Another 8 standalone
+> utilities & prototypes are pending transfer. Each tool runs independently.
 
 ---
 
-## Product lines (snapshot 2026-12-07)
+## Product lines (snapshot 2026-12-24)
 
-### Document, mail & reading tools (12 public live)
+### Document, mail & reading tools (13 public live)
 
 Local processing for PDFs, scanned archives, mail intake, academic reading, and structured human notes.
 
@@ -27,7 +26,7 @@ Local processing for PDFs, scanned archives, mail intake, academic reading, and 
 | [`DokuZen`](https://github.com/13upto200/DokuZen) | Cross-platform document, PDF, OCR, redaction, and conversion suite |
 | [`DokuReader`](https://github.com/13upto200/DokuReader) | Local-first document library, topic trees, reading state, and PDF bundling |
 | [`CleanMarkdown`](https://github.com/13upto200/CleanMarkdown) | Distraction-free Markdown reader/editor with PDF export |
-| [`LitZentrum`](https://github.com/13upto200/LitZentrum) | Academic literature catalog, BibTeX management, and PDF workspace |
+| [`LitZen`](https://github.com/13upto200/LitZen) | Academic literature catalog, BibTeX management, and PDF workspace |
 | [`PDFtoPDFocr`](https://github.com/13upto200/PDFtoPDFocr) | Batch Tesseract OCR turning scans into searchable PDFs |
 | [`PublisherRescue`](https://github.com/13upto200/PublisherRescue) | Local-first Microsoft Publisher (`.pub`) rescue to editable `.docx`, PDF, and ODG |
 | [`MediaBrain`](https://github.com/13upto200/MediaBrain) | Local media library and playlist organizer backed by SQLite |
@@ -36,8 +35,9 @@ Local processing for PDFs, scanned archives, mail intake, academic reading, and 
 | [`UniversalInvoiceMail`](https://github.com/13upto200/UniversalInvoiceMail) | Invoice/receipt collector with OCR and accounting-ready exports |
 | [`UniversalMailCleaner`](https://github.com/13upto200/UniversalMailCleaner) | Safe IMAP/Gmail mailbox cleanup with trash mode and rules |
 | [`llm-note`](https://github.com/13upto200/llm-note) | Local-first SQLite notebook written by AI assistants on your behalf |
+| [`mail-connector`](https://github.com/13upto200/mail-connector) | Read-only IMAP connector for AI programs with a local SQLite cache and JSON output |
 
-### Files, search, prompts & workspace utilities (16 public live)
+### Files, search, prompts & workspace utilities (18 public live)
 
 Desktop tools for exploring files, repairing cloud-sync locks, indexing knowledge, managing prompts, and packaging Windows apps.
 
@@ -59,8 +59,10 @@ Desktop tools for exploring files, repairing cloud-sync locks, indexing knowledg
 | [`SoftwareCenter`](https://github.com/13upto200/SoftwareCenter) | Desktop launcher for local tools and workspaces |
 | [`LaunchBoards`](https://github.com/13upto200/LaunchBoards) | Tabbed workspace launcher sharing the `SoftwareCenter` core |
 | [`WinStorePackager`](https://github.com/13upto200/WinStorePackager) | GUI and CLI helper for `AppxManifest` and MSIX packaging |
+| [`FavExtract`](https://github.com/13upto200/FavExtract) | Converter between browser bookmark exports and Windows `.url` shortcut folders |
+| [`pic2pic`](https://github.com/13upto200/pic2pic) | Local batch image converter as desktop app and CLI |
 
-### Development, automation & runtime utilities (14 public live)
+### Development, automation & runtime utilities (16 public live)
 
 Local IDEs, static analyzers, API probers, repository triage, and desktop automation helpers.
 
@@ -80,6 +82,8 @@ Local IDEs, static analyzers, API probers, repository triage, and desktop automa
 | [`safe-start-for-codex`](https://github.com/13upto200/safe-start-for-codex) | Staged startup gate preventing automation launch storms |
 | [`companion-for-agy`](https://github.com/13upto200/companion-for-agy) | PTY wrapper capturing Gemini CLI responses cleanly |
 | [`zombie-killer-tray`](https://github.com/13upto200/zombie-killer-tray) | Conservative tray cleanup for orphaned MCP and language servers |
+| [`code-tools`](https://github.com/13upto200/code-tools) | Python CLI tools for AST analysis, structural editing, and context extraction |
+| [`parallels-entfrierer`](https://github.com/13upto200/parallels-entfrierer) | Keeps the Windows desktop clickable while Parallels RAS apps are open (unofficial) |
 
 ### Finance & utilities (1 public live)
 
@@ -119,7 +123,7 @@ Local IDEs, static analyzers, API probers, repository triage, and desktop automa
 
 Unter **13upto200** sammeln sich die eigenständigen Programme und Dienstprogramme desselben Entwicklers (ehemals unter `ellmos` / `*-bricks`) — der geschützte Werkstatthafen zwischen Seemeile 13 und 200, getrennt vom persönlichen Assistenzsystem unter [open201miles](https://github.com/open201miles).
 
-- **Stand 2026-12-07:** Aktuell **43** übertragene öffentliche Werkzeug-Repositories live in `13upto200` (44 öffentliche Repositories inkl. `.github`; Phase-4-Umzüge abgeschlossen). Von den 51 geplanten Einzelwerkzeugen (Dokumente, Mail & Lesen · Dateien, Suche & Workspace · Entwicklung, Automation & Laufzeit · Finanzen & Einzelwerkzeuge) sind die 43 Live-Repos oben direkt verlinkt, und die 8 Einzelwerkzeuge & Prototypen folgen schrittweise.
+- **Stand 2026-12-24:** **48** öffentliche Werkzeug-Repositories (49 einschließlich `.github`), alle oben verlinkt: Dokumente, Mail & Lesen · Dateien, Suche & Workspace · Entwicklung, Automation & Laufzeit · Finanzen. 8 weitere Einzelwerkzeuge & Prototypen folgen.
 - **Gemeinsamer Kern:** lokale Datenspeicherung (SQLite / Dateisystem), klare Trennung vom Assistenzkern (`mile201`) sowie maschinenlesbare Kontextdateien (`llms.txt` / `SKILL.md`).
 
 ---
